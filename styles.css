@@ -422,3 +422,33 @@ main { display: block; }
   .site-nav, .skip-link { display: none; }
   .section--tint { background: none; }
 }
+
+/* ---------- Screenshots ---------- */
+
+.screens {
+  display: grid;
+  gap: 2.5rem 2rem;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+.screens figure { max-width: 18rem; }
+.screens figcaption,
+.watch-figure figcaption { margin-top: 1rem; color: var(--muted); }
+
+/* Outline the screen in the ink colour so light screenshots stand off the light page.
+   The radius matches the corners baked into the images (8.5% of the width). */
+.screen {
+  border: 2px solid var(--ink);
+  border-radius: 8.5% / 3.9%;
+  overflow: hidden;
+  line-height: 0;
+}
+.screen img { display: block; width: 100%; height: auto; }
+.screen--watch { border-radius: 18% / 15%; }
+
+.plus-layout { display: grid; gap: 2.5rem 4rem; align-items: start; }
+@media (min-width: 60rem) {
+  .plus-layout { grid-template-columns: minmax(0, 46rem) 13rem; }
+}
+.watch-figure { max-width: 13rem; }

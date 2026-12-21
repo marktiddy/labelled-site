@@ -11,7 +11,7 @@ no analytics and no third-party requests, which is what the privacy policy promi
 | `404.html` | Not-found page (uses `<base href="/">`, so serve the site from the domain root) |
 | `styles.css` | All styles, light and dark |
 | `fonts/` | Archivo variable font (SIL Open Font License, see `OFL.txt`) |
-| `images/` | App icon in several sizes, and `og-image.png` for link previews |
+| `images/` | App icon in several sizes, `og-image.png` for link previews, and `screens/` (app screenshots) |
 
 Hosted at `https://labelled.marktiddy.co.uk/`. If the domain changes, update the canonical and `og:` URLs in each
 page, `robots.txt` and `sitemap.xml`.
@@ -40,6 +40,13 @@ What's built in:
 
 Automated tools can't check everything. Before launch, try the site once with VoiceOver (Cmd-F5 on a Mac, or
 triple-click the side button on iPhone) and at 200% zoom.
+
+## Screenshots
+
+`images/screens/` holds the website copies that `scripts/frame_screenshots.py` writes in the FoodLog repo
+(`AppStore/screenshots/web/`). To refresh them, re-run that script and copy the files over. The file names are
+referenced in `index.html` (each has a 420 px and an 840 px version, except the watch, which is 420 px only).
+Each image has alt text describing what's on screen: update it if a screenshot changes.
 
 ## Before launch
 
