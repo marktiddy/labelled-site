@@ -18,20 +18,24 @@ page, `robots.txt` and `sitemap.xml`.
 
 ## Design
 
-The page borrows the look of a UK nutrition label: heavy black rules, a condensed grotesque and tabular numbers.
-The hero is a real "Nutrition information" table for the app itself, and the Free vs Plus comparison uses the same style.
-Everything else stays quiet. Light and dark themes follow the visitor's system setting (`prefers-color-scheme`).
+Soft, rounded and calm: a lightly tinted page, white cards, rounded green panels, and pill-shaped navigation and
+buttons. The one bold element is the hero, where a real "Nutrition information" label for the app (accounts 0,
+adverts 0, subscriptions 0) overlaps the Today screen. Archivo's condensed weights carry the headings.
+Light and dark themes follow the visitor's system setting (`prefers-color-scheme`).
+
+Radii: 32px for panels and the footer, 24px for cards and the label, 16px for questions, and pills for buttons and nav.
 
 ## Accessibility (WCAG 2.2 AA)
 
-Checked on 21 Dec 2026 with axe-core 4 (WCAG 2.0/2.1/2.2 A and AA plus best practice) on every page, light and dark,
+Re-checked on 21 Dec 2026 after the redesign, with axe-core 4 (WCAG 2.0/2.1/2.2 A and AA plus best practice) on every page, light and dark,
 at 1280 px and 320 px: **no violations**. Also checked by hand: keyboard order, visible focus, skip link, FAQ open/close
 from the keyboard, and reflow at 320 px with no sideways scrolling.
 
 What's built in:
 - Landmarks (`header`, `nav`, `main`, `footer`), a skip link, one `h1` per page, headings in order
-- Text contrast: at least 5.7:1 everywhere (most pairs above 10:1), in both themes
+- Text contrast: at least 5.1:1 everywhere (most pairs above 10:1), in both themes
 - 3 px focus outlines in the text colour; the header isn't sticky, so focus is never hidden behind it (2.4.11)
+- No sideways scrolling at 320 px (1.4.10): the Free vs Plus table narrows instead of scrolling
 - Links and controls at least 24 × 24 px (2.5.8); nav links 44 px tall
 - Real tables with captions and `scope`, and "Yes"/"No" in words, so meaning never depends on colour
 - Native `<details>` for the questions: no script needed
