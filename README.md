@@ -1,31 +1,55 @@
-# Labelled Website
+# Labelled website
 
-This is the website for the Labelled food logging app.
+A plain static site: four HTML pages, one stylesheet, one self-hosted font. No JavaScript, no cookies,
+no analytics and no third-party requests, which is what the privacy policy promises.
 
-## Features
+| File | Purpose |
+|---|---|
+| `index.html` | Home: what the app does, free vs Plus, privacy, questions |
+| `support.html` | Troubleshooting and contact. Use as the App Store **Support URL** |
+| `privacy.html` | Privacy policy. Use as the App Store **Privacy Policy URL** and in `AppConfig.privacyPolicyURL` |
+| `404.html` | Not-found page (uses `<base href="/">`, so serve the site from the domain root) |
+| `styles.css` | All styles, light and dark |
+| `fonts/` | Archivo variable font (SIL Open Font License, see `OFL.txt`) |
+| `images/` | App icon in several sizes, and `og-image.png` for link previews |
 
-- Responsive design that works on all devices
-- Dark mode support (automatically detects system preference)
-- WCAG 2.2 AA compliant accessibility features
-- SEO optimized content
-- Smooth scrolling navigation
-- Clean, modern design
+Hosted at `https://labelled.marktiddy.co.uk/`. If the domain changes, update the canonical and `og:` URLs in each
+page, `robots.txt` and `sitemap.xml`.
 
-## Files
+## Design
 
-- `index.html` - Main landing page
-- `privacy.html` - Privacy policy page
-- `styles.css` - CSS styles with dark mode support
-- `script.js` - JavaScript for smooth scrolling and interactivity
-- `404.html` - Custom 404 error page
-- `robots.txt` - Search engine robots configuration
-- `sitemap.xml` - XML sitemap for SEO
+The page borrows the look of a UK nutrition label: heavy black rules, a condensed grotesque and tabular numbers.
+The hero is a real "Nutrition information" table for the app itself, and the Free vs Plus comparison uses the same style.
+Everything else stays quiet. Light and dark themes follow the visitor's system setting (`prefers-color-scheme`).
 
-## Design Principles
+## Accessibility (WCAG 2.2 AA)
 
-- WCAG 2.2 AA compliant color contrast ratios
-- Responsive layout using CSS Grid and Flexbox
-- Dark mode support with `prefers-color-scheme` media query
-- Accessible focus states for keyboard navigation
-- Reduced motion support for users with vestibular disorders
-- High contrast mode support
+Checked on 21 Dec 2026 with axe-core 4 (WCAG 2.0/2.1/2.2 A and AA plus best practice) on every page, light and dark,
+at 1280 px and 320 px: **no violations**. Also checked by hand: keyboard order, visible focus, skip link, FAQ open/close
+from the keyboard, and reflow at 320 px with no sideways scrolling.
+
+What's built in:
+- Landmarks (`header`, `nav`, `main`, `footer`), a skip link, one `h1` per page, headings in order
+- Text contrast: at least 5.7:1 everywhere (most pairs above 10:1), in both themes
+- 3 px focus outlines in the text colour; the header isn't sticky, so focus is never hidden behind it (2.4.11)
+- Links and controls at least 24 × 24 px (2.5.8); nav links 44 px tall
+- Real tables with captions and `scope`, and "Yes"/"No" in words, so meaning never depends on colour
+- Native `<details>` for the questions: no script needed
+- Help in the same place on every page: support link and email in the footer (3.2.6)
+- `forced-colors` (Windows High Contrast) and `prefers-reduced-motion` respected; text resizes in `rem`
+
+Automated tools can't check everything. Before launch, try the site once with VoiceOver (Cmd-F5 on a Mac, or
+triple-click the side button on iPhone) and at 200% zoom.
+
+## Before launch
+
+- [ ] When the app is live, replace the "Coming soon to the App Store" box in `index.html` with Apple's official
+      "Download on the App Store" badge (Apple's App Store marketing tools) linking to the app's page. Give the badge
+      `alt="Download on the App Store"`.
+- [ ] Put the support and privacy URLs into App Store Connect and `AppConfig.privacyPolicyURL`.
+- [ ] Re-check the privacy policy if the app ever adds analytics, crash reporting, accounts or a server.
+
+## Hosting
+
+Any static host works (GitHub Pages, Netlify, Cloudflare Pages, or your existing web host). Upload the contents of
+this folder to the domain root and make sure `404.html` is used for missing pages.

@@ -1,130 +1,227 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Labelled - The smart food logging app that helps you track your nutrition and health. Scan barcodes, log meals, and sync with Apple Health.">
-    <meta name="keywords" content="food logging, nutrition tracker, barcode scanner, apple health, health app">
-    <title>Labelled - Food Logging App</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labelled: scan the label, log your food</title>
+<meta name="description" content="Labelled is a free, private food diary for iPhone and iPad. Scan a barcode, choose how much you had, and see your day. No account, no adverts, no subscription.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1511" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://labelled.marktiddy.co.uk/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Labelled">
+<meta property="og:title" content="Labelled: scan the label, log your food">
+<meta property="og:description" content="Labelled is a free, private food diary for iPhone and iPad. Scan a barcode, choose how much you had, and see your day. No account, no adverts, no subscription.">
+<meta property="og:url" content="https://labelled.marktiddy.co.uk/">
+<meta property="og:image" content="https://labelled.marktiddy.co.uk/images/og-image.png">
+<meta property="og:image:alt" content="The Labelled app icon, a leaf inside a barcode scanner frame, next to the words: Labelled. Scan the label. Log your food.">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Labelled</h1>
-            <p>Your smart food logging companion</p>
-        </div>
-    </header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><img src="images/icon-192.png" alt="" width="40" height="40">Labelled</a>
+<nav class="site-nav" aria-label="Main">
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="index.html#plus">Plus</a></li>
+<li><a href="index.html#questions">Questions</a></li>
+<li><a href="support.html">Support</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
 
-    <nav>
-        <div class="container">
-            <ul>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#how-it-works">How It Works</a></li>
-                <li><a href="#download">Download</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="privacy.html">Privacy Policy</a></li>
-            </ul>
-        </div>
-    </nav>
+<section class="hero" aria-labelledby="hero-title">
+<div class="wrap">
+<div>
+<h1 id="hero-title"><span class="line">Scan the label.</span> <span class="line">Log your food.</span></h1>
+<p class="lead">Labelled is a quick, calm food diary for iPhone and iPad. Point your camera at a barcode, choose how much you had, and it&rsquo;s in your diary. No account, no adverts, no subscription.</p>
+<p class="status"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 5v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Coming soon to the App Store</p>
+</div>
 
-    <section class="hero">
-        <div class="container">
-            <h2>Log Your Food, Track Your Health</h2>
-            <p>Scan barcodes, log what you eat, and see today's totals - all synced with Apple Health.</p>
-            <div class="cta-buttons">
-                <a href="#download" class="btn btn-primary">Download on App Store</a>
-                <a href="#features" class="btn btn-secondary">Learn More</a>
-            </div>
-        </div>
-    </section>
+<figure class="label">
+<table>
+<caption>Nutrition information</caption>
+<thead>
+<tr><th scope="col">Typical values</th><th scope="col">Per app</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Accounts to create</th><td>0</td></tr>
+<tr><th scope="row">Adverts</th><td>0</td></tr>
+<tr><th scope="row">Trackers</th><td>0</td></tr>
+<tr><th scope="row">Subscriptions</th><td>0</td></tr>
+<tr class="sub"><th scope="row">of which recurring</th><td>0</td></tr>
+<tr><th scope="row">Price to start</th><td>&pound;0.00</td></tr>
+</tbody>
+</table>
+<figcaption class="note">Plus is an optional one-time purchase.</figcaption>
+</figure>
+</div>
+</section>
 
-    <section id="features" class="features">
-        <div class="container">
-            <h2>Powerful Features</h2>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <h3>Barcode Scanning</h3>
-                    <p>Quickly scan food barcodes to log your meals with detailed nutrition information.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Apple Health Integration</h3>
-                    <p>Automatically sync your food logs with Apple Health for comprehensive health tracking.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>iCloud Sync</h3>
-                    <p>Access your food logs from all your devices with seamless iCloud synchronization.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Widgets</h3>
-                    <p>Check your daily totals right from your Home or Lock Screen with interactive widgets.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section" aria-labelledby="how-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="how-title">How it works</h2>
+</div>
+<ol class="steps">
+<li>
+<h3>Scan the barcode</h3>
+<p>Point your iPhone or iPad at the pack. Labelled finds the product and its nutrition per 100&nbsp;g.</p>
+</li>
+<li>
+<h3>Choose how much</h3>
+<p>Tap a serving or type the grams, pick breakfast, lunch, dinner or a snack, then tap Add.</p>
+</li>
+<li>
+<h3>See your day</h3>
+<p>Calories, protein, carbs and fat add up against your own goals, with every past day kept in your history.</p>
+</li>
+</ol>
+</div>
+</section>
 
-    <section id="how-it-works" class="how-it-works">
-        <div class="container">
-            <h2>How It Works</h2>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>Scan a Barcode</h3>
-                    <p>Use your iPhone's camera to quickly scan food product barcodes.</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>Log Your Meal</h3>
-                    <p>Select the portion size and meal type (breakfast, lunch, dinner, snack).</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>Track Your Health</h3>
-                    <p>View your daily totals and see how your food choices impact your health.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section" aria-labelledby="free-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="free-title">Everything you need, free</h2>
+<p>The whole food diary is free, with no limits on how much you log.</p>
+</div>
+<ul class="features">
+<li><h3>Barcode scanning</h3><p>Reads the barcodes on most packaged food, using the camera on your iPhone or iPad.</p></li>
+<li><h3>Search and quick add</h3><p>Search by name for food without a barcode, or add calories on their own when you just want a number down.</p></li>
+<li><h3>Your saved foods</h3><p>Everything you scan is kept, so the things you eat every week are quick to log again.</p></li>
+<li><h3>Not in the database?</h3><p>Copy the per 100&nbsp;g column from the label once, and Labelled remembers it. Salt is entered just as UK packs print it.</p></li>
+<li><h3>Goals and history</h3><p>Set daily targets for calories, protein, carbs and fat, and look back at any day.</p></li>
+<li><h3>iPhone and iPad, in sync</h3><p>Your diary syncs between your devices through your own iCloud account. Light and dark mode both included.</p></li>
+</ul>
+</div>
+</section>
 
-    <section id="download" class="download">
-        <div class="container">
-            <h2>Get Started Today</h2>
-            <p>Available on iPhone and iPad with support for Apple Watch (coming soon).</p>
-            <div class="app-store-buttons">
-                <a href="#" class="app-store-btn">
-                    <img src="images/app-store.png" alt="Download on App Store">
-                </a>
-            </div>
-        </div>
-    </section>
+<section class="section section--tint" id="plus" aria-labelledby="plus-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="plus-title">Want more? Pay once.</h2>
+<p>Labelled Plus is a single in-app purchase that adds the features that fit Labelled into the rest of your Apple devices. Buy it once and keep it.</p>
+</div>
+<div class="compare-wrap">
+<table class="compare">
+<caption>What&rsquo;s included in Labelled and in Labelled Plus</caption>
+<thead>
+<tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Plus</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Barcode scanning and search</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Food diary, history and saved foods</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Daily goals for calories and macros</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">iCloud sync between iPhone and iPad</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Saves what you log to Apple Health</th><td class="no">No</td><td>Yes</td></tr>
+<tr><th scope="row">Home Screen and Lock Screen widgets</th><td class="no">No</td><td>Yes</td></tr>
+<tr><th scope="row">Apple Watch app and complication</th><td class="no">No</td><td>Yes</td></tr>
+<tr><th scope="row">Export your whole diary as a spreadsheet (CSV)</th><td class="no">No</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<ul class="plus-notes">
+<li>One payment, no subscription. You&rsquo;ll see the price in your own currency in the App Store.</li>
+<li>Family Sharing is on, so everyone in your family group gets Plus too.</li>
+<li>Bought it already? Tap Restore Purchases in Labelled&rsquo;s Settings on any device signed in to the same Apple Account.</li>
+</ul>
+</div>
+</section>
 
-    <section id="faq" class="faq">
-        <div class="container">
-            <h2>Frequently Asked Questions</h2>
-            <div class="faq-item">
-                <h3>How does the app get nutrition data?</h3>
-                <p>Labelled uses Open Food Facts and USDA FoodData Central to provide comprehensive nutrition information for thousands of food products.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Is my data secure?</h3>
-                <p>Your food logs are stored locally on your device and can be synced with iCloud. We never share your personal information with third parties.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Can I use the app without Apple Health?</h3>
-                <p>Yes, you can log food and track your nutrition without connecting to Apple Health, though health integration provides additional benefits.</p>
-            </div>
-        </div>
-    </section>
+<section class="section" aria-labelledby="privacy-title">
+<div class="wrap split">
+<div>
+<h2 id="privacy-title">Your diary stays yours</h2>
+<p>Labelled has no servers of its own. What you log stays on your devices and in your own iCloud account, where nobody else can read it, including me.</p>
+<p>Apple Health only ever receives what you choose to log, and only if you turn it on. Labelled never reads your health data.</p>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+</div>
+<div>
+<h2>Where the numbers come from</h2>
+<p>Product details come from <a href="https://world.openfoodfacts.org">Open Food Facts</a>, the free, open food database built by volunteers, which covers UK and European packs well. US products also come from USDA FoodData Central.</p>
+<p>Only the barcode or the words you search for are sent, nothing about you. If a product is missing or wrong, you can correct it in Labelled, and add it to Open Food Facts to help everyone else.</p>
+</div>
+</div>
+</section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Labelled. All rights reserved.</p>
-            <p>Formerly known as FoodLog</p>
-            <p><a href="privacy.html">Privacy Policy</a></p>
-        </div>
-    </footer>
+<section class="section" id="questions" aria-labelledby="faq-title">
+<div class="wrap">
+<div class="section-head">
+<h2 id="faq-title">Questions</h2>
+</div>
+<div class="faq">
+<details>
+<summary>Is Labelled really free?</summary>
+<div><p>Yes. Scanning, search, logging, history, saved foods, goals and iCloud sync are free, with no limits and no adverts. Labelled Plus is optional.</p></div>
+</details>
+<details>
+<summary>What does Labelled Plus add?</summary>
+<div><p>Apple Health sync, Home Screen and Lock Screen widgets, the Apple Watch app and its complication, and CSV export of your whole diary.</p></div>
+</details>
+<details>
+<summary>Is Plus a subscription?</summary>
+<div><p>No. It&rsquo;s a one-time purchase with nothing recurring. It stays with your Apple Account, and Family Sharing is on.</p></div>
+</details>
+<details>
+<summary>What happens if a barcode isn&rsquo;t recognised?</summary>
+<div><p>Labelled opens a short form laid out like a UK nutrition label. Copy in the per 100&nbsp;g values once, and it&rsquo;s saved for next time.</p></div>
+</details>
+<details>
+<summary>Does Labelled read my health data?</summary>
+<div><p>No. With Plus and your permission, it writes the nutrition of each food you log to Apple Health: energy, protein, carbohydrate, sugars, fat, saturates, fibre and sodium. It never reads anything from Health. Delete an entry in Labelled and it&rsquo;s removed from Health too.</p></div>
+</details>
+<details>
+<summary>Do I need an account?</summary>
+<div><p>No. There&rsquo;s nothing to sign up for. Sync uses the iCloud account already on your device.</p></div>
+</details>
+<details>
+<summary>Which devices does it work on?</summary>
+<div><p>iPhone and iPad with iOS or iPadOS 18 or later. With Plus, there&rsquo;s also an app and complication for a paired Apple Watch.</p></div>
+</details>
+<details>
+<summary>Does it work outside the UK?</summary>
+<div><p>Yes. Open Food Facts covers products from around the world, and the app is available in English, French, German, Spanish, Dutch and Polish.</p></div>
+</details>
+</div>
+<p class="muted" style="margin-top:1.5rem">Something else? <a href="support.html">Visit support</a> or email <a href="mailto:support@marktiddy.co.uk">support@marktiddy.co.uk</a>.</p>
+</div>
+</section>
 
-    <script src="script.js"></script>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div>
+<h2>Get help</h2>
+<ul>
+<li><a href="support.html">Support and troubleshooting</a></li>
+<li><a href="mailto:support@marktiddy.co.uk">support@marktiddy.co.uk</a></li>
+</ul>
+</div>
+<div>
+<h2>About</h2>
+<ul>
+<li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="index.html#questions">Questions</a></li>
+</ul>
+</div>
+<div>
+<p class="small">Labelled is made in the UK by Mark Tiddy. &copy; 2026 Mark Tiddy.</p>
+<p class="small">Food data from <a href="https://world.openfoodfacts.org">Open Food Facts</a> (Open Database Licence) and <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>.</p>
+<p class="small">Apple, Apple Watch, iPhone, iPad and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</div>
+</div>
+</footer>
 </body>
 </html>
