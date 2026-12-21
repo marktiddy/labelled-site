@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: 
+
+Sitemap: https://labelled.marktiddy.co.uk/sitemap.xml
